@@ -1,0 +1,23 @@
+<div class="calculator">
+    <div class="display1">{{display1()}}  {{operatordisplay()}}</div>
+    <div class="display2">{{display2()}}</div>
+    <div class="buttons">
+    <button (click)="digit('7')">7</button>
+    <button (click)="digit('8')">8</button>
+    <button (click)="digit('9')">9</button>
+    <button (click)="operator('+')">+</button>
+    <button (click)="digit('4')">4</button>
+    <button (click)="digit('5')">5</button>
+    <button (click)="digit('6')">6</button>
+    <button (click)="operator('-')">-</button>
+    <button (click)="digit('1')">1</button>
+    <button (click)="digit('2')">2</button>
+    <button (click)="digit('3')">3</button>
+    <button (click)="operator('*')">*</button>
+    <button>.</button>
+    <button (click)="digit('0')">0</button>
+    <button (click)="calculate()">=</button>
+    <button (click)="operator('/')">/</button>
+    </div>
+</div>
+
